@@ -1,0 +1,9 @@
+features,model,r2,rmse,mae,train_rows,test_rows
+Petrol only,Linear regression,-2.802,1973.923,1698.642,518,148
+Petrol only,Random forest,-2.373,1859.09,1616.836,518,148
++ other fares,Linear regression,-1.517,1605.936,1373.816,518,148
++ other fares,Random forest,-0.697,1318.578,1081.781,518,148
++ state/zone,Linear regression,-0.49,1235.801,1022.985,518,148
++ state/zone,Random forest,-0.679,1311.532,1101.995,518,148
++ month,Linear regression,-0.452,1219.731,1007.741,518,148
++ month,Random forest,-0.526,1250.626,1049.471,518,148

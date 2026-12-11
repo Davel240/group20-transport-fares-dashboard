@@ -1,0 +1,16 @@
+column,type,meaning
+month,datetime,First day of the report month (YYYY-MM-01)
+state,text,"State name, Title Case, 'Nasarawa' spelling. Abuja = FCT"
+zone,text,Geopolitical zone (six zones). Added in cleaning
+air_fare,float (Naira),"Air fare, specified routes, single journey (NBS state average)"
+bus_intercity_fare,float (Naira),"Intercity bus, state route, per person. Model target"
+bus_within_city_fare,float (Naira),"Bus within city, per drop"
+okada_fare,float (Naira),"Motorcycle (okada), per drop"
+water_fare,float (Naira),Waterway passenger transport
+pms_price,float (Naira/litre),Average petrol price in the report month
+pms_price_prev_month,float (Naira/litre),Price in the previous month as printed in the same workbook
+pms_price_year_ago,float (Naira/litre),Price in the same month a year earlier as printed in the same workbook
+outlier_flags,text,"Columns where this state is far from the other states in the same month (robust z > 3.5), or 'none'. Row kept"
+suspect_month_cols,text,"Columns where the whole month's national median is a spike or dip against both neighbouring months (Dec 2025 air_fare), or 'none'. Row kept"
+source_file_fare,text,Fare workbook this row came from
+source_file_pms,text,Petrol workbook this row came from

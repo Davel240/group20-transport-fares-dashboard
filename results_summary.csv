@@ -1,0 +1,8 @@
+Question,Finding
+Q1 Gap across states,Water fares differ 7.8 times between the dearest (Rivers) and cheapest (Borno) state; air only 1.3 times.
+Q1 Intercity bus,Ogun pays 55% more than Kwara.
+Q2 Change,"Okada +91%, within-city bus +55%, water +51%, intercity bus +28%, air +25%; petrol +34%."
+Q2 Zones,"Intercity fares rose fastest in the North West (+41%), slowest in the South South (+19%)."
+Q3 Delay,"Same-month r = 0.58, 1 month r = 0.31, 2 months r = -0.13: no delayed response."
+Q4 Strength,Pooled r = 0.26; 33 of 37 states positive over time (median r = 0.52); within-month average r = -0.09.
+Q5 Prediction,"Held-out R2 below zero for all models; best RMSE N1,220 vs N1,859 with petrol only."
